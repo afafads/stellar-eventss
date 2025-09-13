@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stellar Events - Your Vision, Our Expertise</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f8fafc; /* A light gray background */
+        }
+        .hero-section {
+            background-image: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('file:///C:/Users/choud/Downloads/Eventgemini/Congres%20Event.jpeg');
+            background-size: cover;
+            background-position: center;
+        }
+        .gallery-img {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .gallery-img:hover {
+            transform: scale(1.05);
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+        }
+        /* Custom animation for fade-in effect on scroll */
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .fade-in-element {
+            animation: fadeIn 0.5s ease-out forwards;
+        }
+    </style>
+</head>
+<body class="text-gray-800">
+
+    <!-- Header & Navigation -->
+    <header id="header" class="bg-white/80 backdrop-blur-md fixed top-0 left-0 right-0 z-50 shadow-md">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="#" class="text-2xl font-bold text-slate-800">Stellar Events</a>
+            <nav class="hidden md:flex space-x-8 items-center">
+                <a href="#about" class="text-gray-600 hover:text-indigo-600 transition duration-300">About</a>
+                <a href="#services" class="text-gray-600 hover:text-indigo-600 transition duration-300">Services</a>
+                <a href="#gallery" class="text-gray-600 hover:text-indigo-600 transition duration-300">Gallery</a>
+                <a href="#testimonials" class="text-gray-600 hover:text-indigo-600 transition duration-300">Testimonials</a>
+                <a href="#contact" class="bg-indigo-600 text-white px-5 py-2 rounded-full hover:bg-indigo-700 transition duration-300 shadow-lg">Contact Us</a>
+            </nav>
+            <button id="mobile-menu-button" class="md:hidden">
+                <i data-lucide="menu"></i>
+            </button>
+        </div>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden px-6 pb-4">
+            <a href="#about" class="block py-2 text-gray-600 hover:text-indigo-600">About</a>
+            <a href="#services" class="block py-2 text-gray-600 hover:text-indigo-600">Services</a>
+            <a href="#gallery" class="block py-2 text-gray-600 hover:text-indigo-600">Gallery</a>
+            <a href="#testimonials" class="block py-2 text-gray-600 hover:text-indigo-600">Testimonials</a>
+            <a href="#contact" class="block mt-2 bg-indigo-600 text-white text-center px-5 py-2 rounded-full hover:bg-indigo-700">Contact Us</a>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero-section h-screen flex items-center justify-center text-white text-center pt-16">
+            <div class="container mx-auto px-6">
+                <h1 class="text-4xl md:text-6xl font-extrabold leading-tight mb-4 animate-fade-in-down">Creating Unforgettable Experiences</h1>
+                <p class="text-lg md:text-xl text-gray-200 mb-8 max-w-3xl mx-auto animate-fade-in-up">From intimate gatherings to grand celebrations, we bring your vision to life with precision, passion, and flair.</p>
+                <a href="#contact" class="bg-white text-indigo-600 font-bold py-3 px-8 rounded-full text-lg hover:bg-gray-200 transition duration-300 transform hover:scale-105 shadow-2xl">Plan Your Event</a>
+            </div>
+        </section>
+
+        <!-- About Us Section -->
+        <section id="about" class="py-20 bg-white">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-12">
+                    <h2 class="text-3xl md:text-4xl font-bold text-slate-800">About Stellar Events</h2>
+                    <p class="text-gray-600 mt-4 max-w-2xl mx-auto">Your premier partner in event management.</p>
+                </div>
+                <div class="flex flex-col md:flex-row items-center gap-12">
+                    <div class="md:w-1/2">
+                        <img src="file:///C:/Users/choud/Downloads/Eventgemini/Team.jpeg" alt="Our Team at an Event" class="rounded-2xl shadow-xl w-full">
+                    </div>
+                    <div class="md:w-1/2">
+                        <h3 class="text-2xl font-semibold mb-4 text-slate-700">Who We Are</h3>
+                        <p class="text-gray-600 leading-relaxed mb-4">Stellar Events is a full-service event management company dedicated to creating exceptional events for our clients. With years of experience and a passion for perfection, our team handles every detail, from concept to execution.</p>
+                        <p class="text-gray-600 leading-relaxed">We believe that every event is a unique story waiting to be told. Our mission is to tell that story in the most memorable and impactful way possible, ensuring a seamless and stress-free experience for you and your guests.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section id="services" class="py-20">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-12">
+                    <h2 class="text-3xl md:text-4xl font-bold text-slate-800">Our Services</h2>
+                    <p class="text-gray-600 mt-4 max-w-2xl mx-auto">We offer a wide range of services to make your event a success.</p>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <!-- Service Card 1 -->
+                    <div class="bg-white p-8 rounded-2xl shadow-lg hover:shadow-2xl transition-shadow duration-300 text-center">
+                        <div class="bg-indigo-100 text-indigo-600 rounded-full h-16 w-16 flex items-center justify-center mx-auto mb-6">
+                            <i data-lucide="building-2" class="h-8 w-8"></i>
+                        </div>
+                        <h3 class="text-xl font-semibold mb-3">Corporate Events</h3>
+                        <p class="text-gray-600">Conferences, product launches, and award ceremonies that reflect your brand's excellence.</p>
+                    </div>
+                    <!-- Service Card 2 -->
+                    <div class="bg-white p-8 rounded-2xl shadow-lg hover:shadow-2xl transition-shadow duration-300 text-center">
+                        <div class="bg-indigo-100 text-indigo-600 rounded-full h-16 w-16 flex items-center justify-center mx-auto mb-6">
+                            <i data-lucide="heart" class="h-8 w-8"></i>
+                        </div>
+                        <h3 class="text-xl font-semibold mb-3">Weddings & Anniversaries</h3>
+                        <p class="text-gray-600">Crafting dream weddings and milestone celebrations with a personal touch.</p>
+                    </div>
+                    <!-- Service Card 3 -->
+                    <div class="bg-white p-8 rounded-2xl shadow-lg hover:shadow-2xl transition-shadow duration-300 text-center">
+                        <div class="bg-indigo-100 text-indigo-600 rounded-full h-16 w-16 flex items-center justify-center mx-auto mb-6">
+                            <i data-lucide="party-popper" class="h-8 w-8"></i>
+                        </div>
+                        <h3 class="text-xl font-semibold mb-3">Private Parties</h3>
+                        <p class="text-gray-600">Birthdays, anniversaries, and themed parties that are guaranteed to be a hit.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Gallery Section -->
+        <section id="gallery" class="py-20 bg-white">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-12">
+                    <h2 class="text-3xl md:text-4xl font-bold text-slate-800">Event Gallery</h2>
+                    <p class="text-gray-600 mt-4 max-w-2xl mx-auto">A glimpse into some of our successful events.</p>
+                </div>
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                    <img src="file:///C:/Users/choud/Downloads/Eventgemini/Wedding-2.png" alt="Wedding Event" class="gallery-img rounded-xl">
+                    <img src="file:///C:/Users/choud/Downloads/Eventgemini/Corporate-2.png" alt="Corporate Conference" class="gallery-img rounded-xl">
+                    <img src="file:///C:/Users/choud/Downloads/Eventgemini/Birthday.png" alt="Birthday Party" class="gallery-img rounded-xl">
+                    <img src="file:///C:/Users/choud/Downloads/Eventgemini/Launch-2.png" alt="Gala Dinner" class="gallery-img rounded-xl">
+                    <img src="https://placehold.co/600x400/64748b/ffffff?text=Product+Launch" alt="Product Launch" class="gallery-img rounded-xl">
+                    <img src="https://placehold.co/600x400/64748b/ffffff?text=Outdoor+Festival" alt="Outdoor Festival" class="gallery-img rounded-xl">
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials Section -->
+        <section id="testimonials" class="py-20">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-12">
+                    <h2 class="text-3xl md:text-4xl font-bold text-slate-800">What Our Clients Say</h2>
+                    <p class="text-gray-600 mt-4 max-w-2xl mx-auto">We are proud to have happy clients.</p>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <!-- Testimonial 1 -->
+                    <div class="bg-white p-8 rounded-2xl shadow-lg">
+                        <p class="text-gray-600 mb-6 italic">"Stellar Events turned our dream wedding into a reality. Every detail was perfect, and we could just enjoy our special day without any worries. Highly recommended!"</p>
+                        <div class="flex items-center">
+                            <img src="https://placehold.co/50x50/e0e7ff/4338ca?text=A.S." alt="Client Avatar" class="rounded-full mr-4">
+                            <div>
+                                <p class="font-semibold">Anna & Sam</p>
+                                <p class="text-sm text-gray-500">Wedding Client</p>
+                            </div>
+                        </div>
+                    </div>
+                     <!-- Testimonial 2 -->
+                    <div class="bg-white p-8 rounded-2xl shadow-lg">
+                        <p class="text-gray-600 mb-6 italic">"The annual conference was our best one yet, thanks to the Stellar Events team. Their professionalism and creativity are unmatched. Looking forward to next year!"</p>
+                        <div class="flex items-center">
+                            <img src="https://placehold.co/50x50/e0e7ff/4338ca?text=J.D." alt="Client Avatar" class="rounded-full mr-4">
+                            <div>
+                                <p class="font-semibold">John Doe</p>
+                                <p class="text-sm text-gray-500">CEO, TechCorp</p>
+                            </div>
+                        </div>
+                    </div>
+                     <!-- Testimonial 3 -->
+                    <div class="bg-white p-8 rounded-2xl shadow-lg">
+                        <p class="text-gray-600 mb-6 italic">"An absolutely epic 40th birthday bash! The theme was executed brilliantly, and my guests are still talking about it. Thank you for making it so special."</p>
+                        <div class="flex items-center">
+                            <img src="https://placehold.co/50x50/e0e7ff/4338ca?text=M.R." alt="Client Avatar" class="rounded-full mr-4">
+                            <div>
+                                <p class="font-semibold">Maria Rodriguez</p>
+                                <p class="text-sm text-gray-500">Private Party Client</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="py-20 bg-indigo-50">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-12">
+                    <h2 class="text-3xl md:text-4xl font-bold text-slate-800">Get In Touch</h2>
+                    <p class="text-gray-600 mt-4 max-w-2xl mx-auto">Let's start planning your next incredible event together.</p>
+                </div>
+                <div class="max-w-4xl mx-auto bg-white p-8 md:p-12 rounded-2xl shadow-xl">
+                    <form>
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
+                            <input type="text" placeholder="Your Name" class="w-full p-3 rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-indigo-500">
+                            <input type="email" placeholder="Your Email" class="w-full p-3 rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-indigo-500">
+                        </div>
+                        <div class="mb-6">
+                             <input type="text" placeholder="Event Type" class="w-full p-3 rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-indigo-500">
+                        </div>
+                        <div class="mb-6">
+                            <textarea placeholder="Tell us about your event..." rows="5" class="w-full p-3 rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-indigo-500"></textarea>
+                        </div>
+                        <div class="text-center">
+                            <button type="submit" class="bg-indigo-600 text-white font-bold py-3 px-8 rounded-full text-lg hover:bg-indigo-700 transition duration-300 transform hover:scale-105 shadow-lg">Send Message</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-slate-800 text-white py-12">
+        <div class="container mx-auto px-6 text-center">
+            <p class="text-2xl font-bold mb-4">Stellar Events</p>
+            <div class="flex justify-center space-x-6 mb-6">
+                <a href="#" class="hover:text-indigo-400 transition duration-300"><i data-lucide="facebook"></i></a>
+                <a href="#" class="hover:text-indigo-400 transition duration-300"><i data-lucide="instagram"></i></a>
+                <a href="#" class="hover:text-indigo-400 transition duration-300"><i data-lucide="twitter"></i></a>
+                <a href="#" class="hover:text-indigo-400 transition duration-300"><i data-lucide="linkedin"></i></a>
+            </div>
+            <p class="text-gray-400">&copy; <span id="year"></span> Stellar Events. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Lucide Icons
+        lucide.createIcons();
+
+        // Mobile Menu Toggle
+        const mobileMenuButton = document.getElementById('mobile-menu-button');
+        const mobileMenu = document.getElementById('mobile-menu');
+        mobileMenuButton.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Set current year in footer
+        document.getElementById('year').textContent = new Date().getFullYear();
+
+        // Animate on scroll
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('fade-in-element');
+                }
+            });
+        }, { threshold: 0.1 });
+
+        document.querySelectorAll('section > div').forEach(el => {
+            observer.observe(el);
+        });
+
+    </script>
+</body>
+</html>
